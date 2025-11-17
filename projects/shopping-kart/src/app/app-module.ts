@@ -8,8 +8,9 @@ import { CommonModule } from '@angular/common';
   declarations: [
   ],
   imports: [
-    CommonModule,
-    AppRoutingModule
+    BrowserModule,
+    AppRoutingModule,
+    CommonModule
   ],
   providers: [
     provideBrowserGlobalErrorListeners()
