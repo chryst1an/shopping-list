@@ -1,0 +1,25 @@
+<h1 class="ps-5">Carrinho</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Produto</th>
+      <th scope="col">Quantidade</th>
+      <th scope="col">Preço</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (product of products();track $index; let i = $index) {
+    <tr>
+      <th scope="row">{{ i + 1 }}</th>
+      <td>{{ product.nome }}</td>
+      <td>{{ product.quantidade }}</td>
+      <td>R$ {{ product.preco | number:'1.2-2'}}</td>
+    </tr>
+    }
+  </tbody>
+</table>
+
+<h2 class="text-end pe-5" >Total: R$ {{ total() | number:'1.2-2' }}</h2>
+
+<router-outlet></router-outlet>

@@ -22,5 +22,25 @@
     "typeCheckHostBindings": true,
     "strictTemplates": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/shopping-kart/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/shopping-kart/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/shell/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/shell/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/product-list/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/product-list/tsconfig.spec.json"
+    }
+  ]
 }
